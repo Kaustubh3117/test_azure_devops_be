@@ -3,6 +3,6 @@
     "express": "^5.3.0"
   },
   "scripts": {
-    "run": "node index.js"
+    "start": "node index.js"
   }
 }
