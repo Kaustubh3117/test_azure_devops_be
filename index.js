@@ -4,7 +4,7 @@ const app = express()
 
 app.use(cors({
   origin: [
-    "https://your-frontend.azurestaticapps.net",
+    "https://todos-be-fhazfmeqa6b2hpgc.westus3-01.azurewebsites.net/",
     "http://localhost:5173"
   ],
   methods: ["GET", "POST", "PUT", "PATCH", "DELETE"],
