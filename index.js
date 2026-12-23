@@ -14,7 +14,7 @@ app.use(cors({
 app.use(express.json())
 
 app.get("/", (req, res) => {
-    res.send("Hello Azure Devops")
+    res.status(200).send("Hello Azure Devops")
 })
 
 app.listen(8080, () =>{
